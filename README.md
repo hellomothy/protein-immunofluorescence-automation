@@ -6,11 +6,13 @@ experimental recipe and from instrument-specific drivers.
 
 ## What lab members should open first
 
-1. [`protocols/immunofluorescence.py`](protocols/immunofluorescence.py) — the
+1. [`adapter/motion_viewer.html`](adapter/motion_viewer.html) and [`adapter/assembly_details.png`](adapter/assembly_details.png) — the final    plate adapter design.
+2. [`adapter/plate_shaker.mp4`](adapter/plate_shaker.mp4) and [`adapter/plate_tilter.mp4`](adapter/plate_tilter.mp4) — live demonstration of mixing and tilting functionality of adapter.
+3. [`protocols/immunofluorescence.py`](protocols/immunofluorescence.py) — the
    experiment-level entry point.
-2. [`automation/operations.py`](automation/operations.py) — reusable lab actions.
-3. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — how actions map to devices.
-4. [`docs/PROTOCOL_MAPPING.md`](docs/PROTOCOL_MAPPING.md) — published 4i steps and
+4. [`automation/operations.py`](automation/operations.py) — reusable lab actions.
+5. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — how actions map to devices.
+6. [`docs/PROTOCOL_MAPPING.md`](docs/PROTOCOL_MAPPING.md) — published 4i steps and
    adaptation assumptions.
 
 To reuse the framework, implement the small device ports in `automation/` for
