@@ -1,0 +1,14 @@
+{
+  "measurement_status": "UNCALIBRATED",
+  "deck_rotation_deg": 0.0,
+  "deck_translation_mm": [0.0, 0.0, 0.0],
+  "dish": {
+    "diameter_mm": 40.0,
+    "rim_height_mm": 0.0,
+    "recessed_floor_depth_mm": 0.0,
+    "recessed_region_diameter_mm": 0.0,
+    "max_working_volume_ul": 1000.0,
+    "approach_clearance_mm": 20.0,
+    "floor_safety_margin_mm": 2.0
+  }
+}

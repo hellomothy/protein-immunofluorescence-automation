@@ -1,0 +1,9 @@
+{
+  "instrument": "Hamilton Microlab STARlet",
+  "pipetting_modes": ["1mL span-8", "MPH96"],
+  "layout_id": "PLACEHOLDER_UNREGISTERED",
+  "dish_positions": ["A-1", "A-2", "A-3", "B-1", "B-2", "B-3"],
+  "reagent_sources": ["PBS", "ddH2O", "Elution buffer", "Blocking buffer", "Primary antibody", "Secondary antibody", "DNA stain", "Imaging buffer"],
+  "waste": "Dedicated VENUS waste",
+  "measured_tracks": false
+}

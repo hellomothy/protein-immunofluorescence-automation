@@ -1,0 +1,13 @@
+{
+  "aspiration_residual_ul": 30.0,
+  "reagents": [
+    {"name": "PBS", "container": "50ml_tube", "volume_per_dish_ul": 100.0, "wash_cycles_by_step": [5, 5, 5, 5, 5]},
+    {"name": "ddH2O", "container": "reservoir", "volume_per_dish_ul": 100.0, "wash_cycles_by_step": [5, 3, 3, 5]},
+    {"name": "4i blocking buffer", "container": "reservoir", "volume_per_dish_ul": 30.0, "incubation_s": 3600},
+    {"name": "Elution buffer", "container": "reservoir", "volume_per_dish_ul": 100.0, "uses_per_cycle": 3, "incubation_s": 600},
+    {"name": "Primary antibody", "container": "1.5ml_tube", "volume_per_dish_ul": 30.0, "incubation_s": 7200},
+    {"name": "Secondary antibody", "container": "1.5ml_tube", "volume_per_dish_ul": 30.0, "incubation_s": 3600, "light_protected": true},
+    {"name": "DNA stain", "container": "1.5ml_tube", "volume_per_dish_ul": 100.0, "light_protected": true},
+    {"name": "Imaging buffer", "container": "reservoir", "volume_per_dish_ul": 100.0, "incubation_s": 2100, "light_protected": true}
+  ]
+}

@@ -1,0 +1,32 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Hamilton SDK/source checkout and installers are separate dependencies.
+venus-python-sdk/
+VENUS_PYTHON_SDK_REFERENCE.md
+*.exe
+*.msi
+
+# Local calibration, authentication, run outputs, and instrument logs.
+plate_home.json
+calibration*.json
+secrets*.json
+.env
+.env.*
+*.log
+*.run.csv
+run_state*.json
+
+# OS/editor clutter
+.DS_Store
+.vscode/
+.idea/
