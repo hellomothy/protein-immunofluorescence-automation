@@ -48,7 +48,7 @@ Reusable core and simulation complete. Biological, deck, and hardware commission
 
 ## Verification results
 - `python3 plate_controller.py --function 2 --angle 5 --simulate`: passed; 228 roll pulses; final roll +5.010°; final pitch 0°.
-- `.venv/bin/python -m pytest -q`: 11 tests passed.
+- `.venv/bin/python -m pytest -q`: 12 tests passed.
 - `.venv/bin/python protocols/immunofluorescence.py`: passed with 16 checkpoints in a two-cycle hardware-free run.
 
 The complete published protocol Section C values were extracted from the PDF:
@@ -67,5 +67,5 @@ buffer volumes, 100 µL wash volumes, and corresponding 10 min/1 h/2 h/30–45 m
 - Local Git repository initialized on `main`; curated project files are staged.
 - Repository name requested: `protein-immunofluorescence-automation`.
 - Requested visibility: private, personal account.
-- The integrated GitHub browser is currently signed out; create/push cannot complete until the owner authenticates and the remote repository is created.
+- GitHub creation/push remains pending: the integrated browser still showed a sign-in page and its page session became unavailable. The local repository is ready to push after authentication.
 - Do not add a license without the lab/PI's distribution approval.
