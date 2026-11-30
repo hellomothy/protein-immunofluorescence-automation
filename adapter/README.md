@@ -24,6 +24,7 @@ The design uses exactly two 28BYJ-48 motors and two Adafruit AS5600 boards. The 
 - `STL/pinion.stl`: print two identical motor pinions.
 - `STL/fit_coupon.stl`: optional F686 / 608RS / R8-2RS / 685 comparison coupon with journals, magnet pocket and motor-socket test; not an assembly component. Print one pinion as the motor-shaft fit test.
 - `plate_adapter.scad` and `gear_profiles.scad`: editable source. Keep together. Set `part` to an STL name without the extension to regenerate it. `pitch` and `roll` control the assembled preview.
+- `plate_shaker.mp4` and `plate_tilter.mp4`: mp4 files with live demonstration of the adapter plate shaking and tilting capabilities.
 
 There are nine functional printed pieces, plus the optional coupon. Bearings, bolts, washers, magnets and electronics are additional components.
 
